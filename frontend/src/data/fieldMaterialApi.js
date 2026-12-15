@@ -48,7 +48,7 @@ export const getMyMaterialRequest = (name) =>
 
 // One page of the Item master, A to Z, as the desktop line picker reads it (enabled, not fixed
 // assets), narrowed on the server by name or code: { rows: [{ name, item_code, item_name,
-// stock_uom, standard_rate, whole_number }], has_more } (whole_number: the unit takes whole
+// stock_uom, last_purchase_rate, whole_number }], has_more } (whole_number: the unit takes whole
 // numbers only).
 export const listItems = ({ search = "", start = 0, page_length = 20 } = {}) =>
 	call("buildsuite_core.api.field_material.list_items", {

@@ -228,7 +228,7 @@ function addItem(i) {
 		qty: 1,
 		description: "",
 		cost_code: null,
-		rate: Number(i.standard_rate) || 0,
+		rate: Number(i.last_purchase_rate) || 0,
 		noteOpen: false,
 	});
 }
